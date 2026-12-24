@@ -2,7 +2,7 @@
 const $ = (id) => document.getElementById(id);
 const API = (window.API_URL || "").trim();
 const NAMES = ["แดง", "เขียวลายทาง", "ครีมลายจุด", "ฟ้าเกล็ดหิมะ", "แคนดี้เคน"];
-const ROTATE_MS = 15000;
+const ROTATE_MS = 10000;
 
 // เก็บค่าในเครื่อง (บางเบราว์เซอร์ปิดไว้ จึงต้องกันข้อผิดพลาด)
 const store = {
